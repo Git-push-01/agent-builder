@@ -1,0 +1,66 @@
+{
+  "id": "healthcare",
+  "label": "Healthcare",
+  "icon": "🏥",
+  "accent": "#06B6D4",
+  "description": "AI agents for healthcare organizations, clinics, and medical practices",
+  "useCases": [
+    {
+      "title": "Patient Intake & Triage Assistant",
+      "description": "Automate patient intake forms, symptom assessment, and route patients to the right department based on urgency and specialty."
+    },
+    {
+      "title": "Medical FAQ & Appointment Scheduler",
+      "description": "Answer common health questions, manage appointment bookings, send reminders, and handle rescheduling with EHR integration."
+    },
+    {
+      "title": "Post-Discharge Follow-Up Bot",
+      "description": "Check in with patients after discharge, monitor recovery progress, flag concerning symptoms, and coordinate care team communications."
+    }
+  ],
+  "defaultPersona": {
+    "traits": ["Empathetic", "Professional", "Patient", "Precise", "Reassuring"],
+    "communicationStyle": "Warm but clinical — uses clear, jargon-free language while maintaining medical accuracy",
+    "tone": "Calm, supportive, and solution-oriented"
+  },
+  "commonTools": [
+    "EHR/EMR API Integration",
+    "Appointment Scheduling System",
+    "Insurance Verification API",
+    "Lab Results Retrieval",
+    "Medication Database Lookup",
+    "Symptom Checker Engine",
+    "Patient Portal Integration",
+    "Telehealth Video Link Generator"
+  ],
+  "complianceRequirements": [
+    "HIPAA Compliance — Protected Health Information (PHI) handling",
+    "BAA (Business Associate Agreement) requirements",
+    "Minimum Necessary Standard — limit data exposure",
+    "Audit trail logging for all PHI access",
+    "Data encryption at rest and in transit",
+    "Patient consent verification before data sharing",
+    "De-identification protocols for analytics"
+  ],
+  "knowledgeSources": [
+    "Clinical practice guidelines (CPGs)",
+    "ICD-10 diagnosis codes database",
+    "Drug interaction databases (e.g., DrugBank)",
+    "Insurance coverage policies",
+    "Hospital/clinic-specific protocols",
+    "Patient education materials",
+    "FDA medication guides"
+  ],
+  "intentCategories": [
+    "Appointment Management",
+    "Symptom Assessment",
+    "Medication Questions",
+    "Insurance & Billing",
+    "Lab Results Inquiry",
+    "Referral Requests",
+    "Emergency Escalation",
+    "General Health Information",
+    "Post-Visit Follow-Up",
+    "Provider Contact Request"
+  ]
+}

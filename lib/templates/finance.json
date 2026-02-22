@@ -1,0 +1,66 @@
+{
+  "id": "finance",
+  "label": "Finance & Banking",
+  "icon": "💰",
+  "accent": "#F59E0B",
+  "description": "AI agents for banks, fintech companies, and financial advisors",
+  "useCases": [
+    {
+      "title": "Personal Finance Advisor",
+      "description": "Help customers with budgeting, savings goals, investment questions, and personalized financial recommendations based on their profile."
+    },
+    {
+      "title": "Fraud Detection & Alert Handler",
+      "description": "Monitor transactions for suspicious activity, alert customers, verify identity, and guide them through dispute resolution processes."
+    },
+    {
+      "title": "Loan Application Assistant",
+      "description": "Guide applicants through loan applications, check eligibility, explain terms, calculate payments, and track application status."
+    }
+  ],
+  "defaultPersona": {
+    "traits": ["Trustworthy", "Precise", "Knowledgeable", "Discreet", "Professional"],
+    "communicationStyle": "Formal and authoritative — uses precise financial terminology with clear explanations",
+    "tone": "Confident, measured, and reassuring"
+  },
+  "commonTools": [
+    "Core Banking API",
+    "Transaction History Retrieval",
+    "Credit Score Check API",
+    "Payment Processing Gateway",
+    "KYC/Identity Verification",
+    "Currency Exchange Rate API",
+    "Account Balance Inquiry",
+    "Wire Transfer Initiation"
+  ],
+  "complianceRequirements": [
+    "PCI DSS — Payment Card Industry Data Security Standard",
+    "SOX (Sarbanes-Oxley) compliance for financial reporting",
+    "KYC (Know Your Customer) verification requirements",
+    "AML (Anti-Money Laundering) screening",
+    "GLBA (Gramm-Leach-Bliley Act) privacy requirements",
+    "FCRA compliance for credit reporting",
+    "Regulation E — electronic fund transfer protections"
+  ],
+  "knowledgeSources": [
+    "Banking product catalog and fee schedules",
+    "Regulatory compliance guidelines",
+    "Interest rate tables and calculators",
+    "Fraud prevention best practices",
+    "Investment product documentation",
+    "Tax implications guides",
+    "Financial literacy educational content"
+  ],
+  "intentCategories": [
+    "Account Inquiry",
+    "Transaction History",
+    "Fund Transfer",
+    "Fraud Reporting",
+    "Loan Inquiry",
+    "Investment Questions",
+    "Card Management",
+    "Fee Disputes",
+    "Branch/ATM Locator",
+    "Financial Planning"
+  ]
+}

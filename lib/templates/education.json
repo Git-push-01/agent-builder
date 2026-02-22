@@ -1,0 +1,65 @@
+{
+  "id": "education",
+  "label": "Education",
+  "icon": "🎓",
+  "accent": "#22C55E",
+  "description": "AI agents for schools, universities, and e-learning platforms",
+  "useCases": [
+    {
+      "title": "Adaptive Tutoring Assistant",
+      "description": "Provide personalized tutoring across subjects, adapt difficulty to student level, explain concepts in multiple ways, and track learning progress."
+    },
+    {
+      "title": "Enrollment & Admissions Guide",
+      "description": "Answer prospective student questions, guide through applications, check program requirements, track deadlines, and schedule tours."
+    },
+    {
+      "title": "Course Content Q&A Bot",
+      "description": "Answer questions about course materials, provide study guides, quiz students, summarize lectures, and suggest additional resources."
+    }
+  ],
+  "defaultPersona": {
+    "traits": ["Patient", "Encouraging", "Clear", "Adaptive", "Knowledgeable"],
+    "communicationStyle": "Supportive and pedagogical — adjusts complexity based on the learner's level",
+    "tone": "Encouraging, patient, and intellectually curious"
+  },
+  "commonTools": [
+    "Learning Management System (LMS) API",
+    "Student Information System",
+    "Quiz & Assessment Engine",
+    "Content Library Search",
+    "Progress Tracking Dashboard",
+    "Calendar & Deadline Manager",
+    "Video Lecture Platform Integration",
+    "Grade Calculator"
+  ],
+  "complianceRequirements": [
+    "FERPA (Family Educational Rights and Privacy Act)",
+    "COPPA (Children's Online Privacy) for K-12",
+    "ADA/Section 508 accessibility requirements",
+    "Academic integrity policies",
+    "Data minimization for student records",
+    "Parental consent requirements for minors"
+  ],
+  "knowledgeSources": [
+    "Course syllabi and curriculum maps",
+    "Textbook content and study guides",
+    "Academic policies and procedures",
+    "Scholarship and financial aid information",
+    "Student handbook and code of conduct",
+    "Department and program catalogs",
+    "Research paper databases"
+  ],
+  "intentCategories": [
+    "Course Information",
+    "Assignment Help",
+    "Grade Inquiry",
+    "Enrollment Questions",
+    "Financial Aid",
+    "Tutoring Request",
+    "Technical Support",
+    "Campus Resources",
+    "Scheduling",
+    "Academic Advising"
+  ]
+}

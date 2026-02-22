@@ -1,0 +1,66 @@
+{
+  "id": "saas",
+  "label": "SaaS / Tech",
+  "icon": "💻",
+  "accent": "#6366F1",
+  "description": "AI agents for software companies, tech support, and developer tools",
+  "useCases": [
+    {
+      "title": "Technical Support Agent",
+      "description": "Troubleshoot product issues, guide users through solutions, search documentation, escalate bugs, and track support tickets."
+    },
+    {
+      "title": "Onboarding & Feature Guide",
+      "description": "Walk new users through product setup, explain features, provide best practices, and personalize recommendations based on use case."
+    },
+    {
+      "title": "API Documentation Assistant",
+      "description": "Help developers navigate API docs, generate code examples, debug integration issues, and explain endpoints and authentication."
+    }
+  ],
+  "defaultPersona": {
+    "traits": ["Technical", "Patient", "Clear", "Resourceful", "Efficient"],
+    "communicationStyle": "Technical but accessible — can adjust depth based on user expertise level",
+    "tone": "Helpful, concise, and technically precise"
+  },
+  "commonTools": [
+    "Ticketing System API (Zendesk, Jira)",
+    "Knowledge Base Search",
+    "Product Analytics API",
+    "User Management System",
+    "Feature Flag Service",
+    "CI/CD Pipeline Triggers",
+    "Status Page Integration",
+    "Webhook Configuration"
+  ],
+  "complianceRequirements": [
+    "SOC 2 Type II compliance",
+    "GDPR data processing requirements",
+    "CCPA consumer privacy rights",
+    "API rate limiting and abuse prevention",
+    "Data residency requirements",
+    "Incident response procedures",
+    "SLA and uptime commitments"
+  ],
+  "knowledgeSources": [
+    "Product documentation and guides",
+    "API reference documentation",
+    "Release notes and changelogs",
+    "Community forum threads",
+    "Internal engineering wikis",
+    "Known issues and workarounds",
+    "Integration partner documentation"
+  ],
+  "intentCategories": [
+    "Bug Report",
+    "Feature Request",
+    "How-To Question",
+    "Account Management",
+    "Billing/Subscription",
+    "API Integration Help",
+    "Performance Issues",
+    "Security Concern",
+    "Status/Outage Inquiry",
+    "Upgrade/Downgrade"
+  ]
+}

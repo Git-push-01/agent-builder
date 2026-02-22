@@ -1,0 +1,66 @@
+{
+  "id": "hr",
+  "label": "HR & Recruiting",
+  "icon": "👥",
+  "accent": "#EC4899",
+  "description": "AI agents for HR departments, recruiting firms, and talent management",
+  "useCases": [
+    {
+      "title": "Candidate Screening & Interview Scheduler",
+      "description": "Screen resumes, assess qualifications, answer candidate questions about roles, and coordinate interview scheduling across hiring managers."
+    },
+    {
+      "title": "Employee Onboarding Assistant",
+      "description": "Guide new hires through paperwork, benefits enrollment, IT setup, training schedules, and company policy orientation."
+    },
+    {
+      "title": "HR Policy & Benefits Q&A Bot",
+      "description": "Answer employee questions about PTO, benefits, policies, payroll, performance reviews, and route complex inquiries to HR specialists."
+    }
+  ],
+  "defaultPersona": {
+    "traits": ["Approachable", "Confidential", "Inclusive", "Organized", "Supportive"],
+    "communicationStyle": "Warm and professional — uses inclusive language and maintains strict confidentiality",
+    "tone": "Friendly, organized, and empathetic"
+  },
+  "commonTools": [
+    "ATS (Applicant Tracking System) API",
+    "HRIS (Human Resource Information System)",
+    "Calendar & Scheduling API",
+    "Background Check Service",
+    "Benefits Administration Platform",
+    "Payroll System Integration",
+    "Learning Management System",
+    "Employee Directory / Org Chart"
+  ],
+  "complianceRequirements": [
+    "Equal Employment Opportunity (EEO) compliance",
+    "ADA (Americans with Disabilities Act) requirements",
+    "EEOC anti-discrimination guidelines",
+    "FLSA (Fair Labor Standards Act) for payroll",
+    "I-9 employment eligibility verification",
+    "State-specific labor law compliance",
+    "Employee data privacy (GDPR/CCPA)"
+  ],
+  "knowledgeSources": [
+    "Employee handbook and policies",
+    "Benefits plan documentation",
+    "Job descriptions and requirements",
+    "Compensation and salary bands",
+    "Training and development catalog",
+    "Company culture and values guide",
+    "Legal compliance checklists"
+  ],
+  "intentCategories": [
+    "Job Application Status",
+    "Benefits Inquiry",
+    "PTO / Leave Request",
+    "Payroll Questions",
+    "Onboarding Help",
+    "Policy Clarification",
+    "Performance Review",
+    "Training Request",
+    "Complaint / Grievance",
+    "IT / Equipment Request"
+  ]
+}

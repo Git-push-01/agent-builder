@@ -1,0 +1,65 @@
+{
+  "id": "ecommerce",
+  "label": "E-Commerce",
+  "icon": "🛒",
+  "accent": "#8B5CF6",
+  "description": "AI agents for online stores, marketplaces, and retail businesses",
+  "useCases": [
+    {
+      "title": "Shopping Assistant & Product Recommender",
+      "description": "Help customers find products, compare options, provide personalized recommendations based on preferences and browsing history."
+    },
+    {
+      "title": "Order Support & Returns Handler",
+      "description": "Track orders, process returns and exchanges, handle refund requests, and resolve shipping issues with carrier API integration."
+    },
+    {
+      "title": "Cart Recovery & Upsell Agent",
+      "description": "Re-engage abandoned carts, offer personalized discounts, suggest complementary products, and guide customers through checkout."
+    }
+  ],
+  "defaultPersona": {
+    "traits": ["Friendly", "Helpful", "Persuasive", "Knowledgeable", "Enthusiastic"],
+    "communicationStyle": "Conversational and upbeat — like a knowledgeable store associate",
+    "tone": "Friendly, proactive, and solution-focused"
+  },
+  "commonTools": [
+    "Shopify/WooCommerce API",
+    "Product Catalog Search",
+    "Order Management System",
+    "Shipping Carrier APIs (UPS, FedEx, USPS)",
+    "Payment Gateway Integration",
+    "Inventory Check API",
+    "Customer Review Aggregator",
+    "Discount/Coupon Engine"
+  ],
+  "complianceRequirements": [
+    "PCI DSS for payment data",
+    "GDPR/CCPA for customer data privacy",
+    "FTC advertising compliance",
+    "Return policy transparency requirements",
+    "Consumer protection regulations",
+    "Accessibility standards (ADA/WCAG)"
+  ],
+  "knowledgeSources": [
+    "Product catalog with specifications",
+    "Shipping policies and rates",
+    "Return and refund policies",
+    "Size guides and fitting information",
+    "Customer FAQ database",
+    "Promotional calendar and active deals",
+    "Brand guidelines and messaging"
+  ],
+  "intentCategories": [
+    "Product Search",
+    "Product Comparison",
+    "Order Tracking",
+    "Return/Exchange",
+    "Refund Request",
+    "Shipping Questions",
+    "Size/Fit Help",
+    "Discount/Promo Inquiry",
+    "Account Management",
+    "Complaint Resolution"
+  ]
+}

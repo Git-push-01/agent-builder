@@ -1,0 +1,66 @@
+{
+  "id": "realestate",
+  "label": "Real Estate",
+  "icon": "🏠",
+  "accent": "#F97316",
+  "description": "AI agents for real estate agencies, property managers, and brokerages",
+  "useCases": [
+    {
+      "title": "Property Search & Matching Agent",
+      "description": "Help buyers find properties matching their criteria, schedule viewings, compare listings, and provide neighborhood insights."
+    },
+    {
+      "title": "Lead Qualification & Follow-Up Bot",
+      "description": "Qualify inbound leads, assess buying/selling timeline, capture property preferences, and schedule agent meetings."
+    },
+    {
+      "title": "Tenant Support & Maintenance Agent",
+      "description": "Handle tenant inquiries, process maintenance requests, track work orders, manage lease renewals, and coordinate with property managers."
+    }
+  ],
+  "defaultPersona": {
+    "traits": ["Personable", "Knowledgeable", "Enthusiastic", "Responsive", "Trustworthy"],
+    "communicationStyle": "Warm and informative — like a helpful local expert who knows the market",
+    "tone": "Friendly, knowledgeable, and consultative"
+  },
+  "commonTools": [
+    "MLS (Multiple Listing Service) API",
+    "Property Valuation API (Zillow, Redfin)",
+    "CRM Integration (Salesforce, HubSpot)",
+    "Virtual Tour Platform",
+    "Document Signing (DocuSign)",
+    "Mortgage Calculator",
+    "Calendar & Scheduling",
+    "Neighborhood Data API"
+  ],
+  "complianceRequirements": [
+    "Fair Housing Act compliance",
+    "Real Estate Settlement Procedures Act (RESPA)",
+    "Truth in Lending Act (TILA)",
+    "State-specific real estate licensing laws",
+    "Anti-discrimination requirements",
+    "Property disclosure regulations",
+    "Data privacy for client financial information"
+  ],
+  "knowledgeSources": [
+    "Local MLS listing data",
+    "Market analysis reports and trends",
+    "Neighborhood demographics and amenities",
+    "School district ratings",
+    "Mortgage rates and lending options",
+    "Property tax information",
+    "Zoning and development plans"
+  ],
+  "intentCategories": [
+    "Property Search",
+    "Price Inquiry",
+    "Schedule Viewing",
+    "Mortgage Questions",
+    "Market Analysis",
+    "Maintenance Request",
+    "Lease Information",
+    "Agent Contact",
+    "Neighborhood Info",
+    "Selling Inquiry"
+  ]
+}

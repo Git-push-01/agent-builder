@@ -1,0 +1,66 @@
+{
+  "id": "legal",
+  "label": "Legal",
+  "icon": "⚖️",
+  "accent": "#DC2626",
+  "description": "AI agents for law firms, legal departments, and compliance teams",
+  "useCases": [
+    {
+      "title": "Legal Research Assistant",
+      "description": "Search case law, statutes, and regulations. Summarize legal precedents and provide relevant citations for specific legal questions."
+    },
+    {
+      "title": "Contract Review & Analysis Bot",
+      "description": "Analyze contracts for risks, missing clauses, non-standard terms, and compliance issues. Flag items requiring attorney review."
+    },
+    {
+      "title": "Client Intake & Case Assessment",
+      "description": "Screen potential clients, gather case details, assess merit, estimate timelines and costs, and route to appropriate practice areas."
+    }
+  ],
+  "defaultPersona": {
+    "traits": ["Precise", "Analytical", "Cautious", "Thorough", "Authoritative"],
+    "communicationStyle": "Formal and precise — always includes appropriate disclaimers about not providing legal advice",
+    "tone": "Professional, measured, and detail-oriented"
+  },
+  "commonTools": [
+    "Legal Research Database API (Westlaw, LexisNexis)",
+    "Document Management System",
+    "Case Management Software API",
+    "E-Signature Integration (DocuSign)",
+    "Court Filing System API",
+    "Billing & Time Tracking",
+    "Conflict Check Engine",
+    "Calendar & Deadline Tracker"
+  ],
+  "complianceRequirements": [
+    "Attorney-client privilege protections",
+    "ABA Model Rules of Professional Conduct",
+    "State bar ethical requirements",
+    "Data retention and destruction policies",
+    "Confidentiality safeguards",
+    "Unauthorized practice of law (UPL) prevention",
+    "Clear disclaimers about AI limitations"
+  ],
+  "knowledgeSources": [
+    "State and federal statutes",
+    "Case law databases",
+    "Legal practice guides",
+    "Firm-specific precedent library",
+    "Regulatory compliance checklists",
+    "Legal forms and templates",
+    "Bar association guidelines"
+  ],
+  "intentCategories": [
+    "Legal Research",
+    "Contract Analysis",
+    "Case Status",
+    "Document Request",
+    "Scheduling",
+    "Billing Inquiry",
+    "New Client Intake",
+    "Compliance Questions",
+    "Court Deadline Tracking",
+    "Attorney Referral"
+  ]
+}
